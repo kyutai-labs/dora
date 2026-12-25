@@ -234,7 +234,7 @@ In order for Dora to find your code, you must pass your training package
 (i.e. `mycode`) as `dora -P mycode [run|launch|grid|info]`.
 This flag can be skipped if `mycode` is in the current working directory and is the only folder with a `train.py` file in it, in which
 case Dora will find it automatically.
-You can also export `DORA_PACKAGE=mycode` to avoid having to give the `-P` flag explicitely.
+You can also export `DORA_PACKAGE=mycode` to avoid having to give the `-P` flag explicitly.
 
 You can use a different script name than `train.py` with `-M, --main_module`,
 or setting the `DORA_MAIN_MODULE` env variable.
@@ -420,7 +420,7 @@ Now let us describe the format for passing parameters overrides or command line 
 
 - Simple parameters (i.e. not nested) can be passed as kwargs, for instance if you have a `--batch_size` flag, you can
 do `launcher.bind(batch_size=64)`.
-- Command line flags can be explicitely passed as a list of strings, for instance `launcher.bind(['--lr=1e-4'])`.
+- Command line flags can be explicitly passed as a list of strings, for instance `launcher.bind(['--lr=1e-4'])`.
 - A dictionary of overrides can be passed, for instance `launcher.bind({'batch_size': 64})`. Note that this
 also allows for nested keys in Hydra: `launcher.bind({'model.channels': 256})`. With Hydra, you can
 also define new keys with `{'+model.activation': 'relu'}`. You must not remove keys though.
@@ -634,7 +634,7 @@ It is a bit different from the usual Slurm config, as it tries to make it as eas
 - `cpus_per_gpu (int)`: number of cpus per gpu, this will set
         the `cpus_per_task` automatically, based on the
         number of gpus and `one_task_per_node`, unless `cpus_per_task`
-        is explicitely provided.
+        is explicitly provided.
 - `cpus_per_task (int or None)`: number of cpus per task.
 - `partition (str)`: partition name.
 - `comment (str)`: comment for the job.

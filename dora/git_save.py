@@ -41,8 +41,8 @@ def check_repo_clean(root: Path, main: DecoratedMain):
     out = run_command(['git', 'status', '--porcelain'])
     filtered = []
     # Here we try to detect the grids package and allow uncommitted changes
-    # only to that folder. The rational is that as we edit the grid file, it is a pain
-    # to constantly be commiting change to it and it should not impact the actual run code.
+    # only to that folder. The rationale is that as we edit the grid file, it is a pain
+    # to constantly be committing changes to it and it should not impact the actual run code.
     grid_name = main.dora.grid_package
     if grid_name is None:
         grid_name = main.package + ".grids"
@@ -103,7 +103,7 @@ def shallow_clone(source: Path, target: Path):
 
 
 def get_new_clone(main: DecoratedMain) -> Path:
-    """Return a fresh clone in side the given path."""
+    """Return a fresh clone inside the given path."""
     source = get_git_root()
     commit = get_git_commit()
     check_repo_clean(source, main)
