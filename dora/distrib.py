@@ -23,7 +23,7 @@ DistribSpec = namedtuple(
 
 
 def set_distrib_env():
-    """Calling this function will set the distributed environement
+    """Calling this function will set the distributed environment
     including the master addr, master port etc. You shouldn't call
     this if you call `dora.distrib.init`, but it can be useful if you need to let
     some other framework handle the distributed initialization.

@@ -59,7 +59,7 @@ class SlurmConfig:
         cpus_per_gpu (int): number of cpus per gpu, this will set
             the `cpus_per_task` automatically, based on the
             number of gpus and `one_task_per_node`, unless `cpus_per_task`
-            is explicitely provided.
+            is explicitly provided.
         cpus_per_task (int or None): number of cpus per task.
         partition (str): partition name
         comment (str): comment for the job.
